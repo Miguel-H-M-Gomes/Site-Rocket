@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rocket League </title>
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Rocket League</h1>
+            <p class="subtitle">Explore as arenas de rocket league</p>
+        </header>
+        <main>
+            <div class="content" id="mainContent">
+                <div class="display" id="displayArea">
+                    <h2>Bem-vindo ao Rocket League</h2>
+                    <p>Selecione uma categoria abaixo para começar a explorar!</p>
+                </div>
+            </div>
+            <div class="button-container">
+                <button class="rl-button" onclick="showArena(0)">Estádio DFH</button>
+                <button class="rl-button" onclick="showArena(1)">Campo dos Campeões</button>
+                <button class="rl-button" onclick="showArena(2)">Neo Tóquio</button>
+                <button class="rl-button" onclick="showArena(3)">Mannfield</button>
+                <button class="rl-button" onclick="showArena(4)">Terra Devastada</button>
+            </div>
+            <div class="button-container mt-20">
+                <button class="rl-button" onclick="showCar(0)">Octane</button>
+                <button class="rl-button" onclick="showCar(1)">Dominus</button>
+                <button class="rl-button" onclick="showCar(2)">Fennec</button>
+            </div>
+            <div class="button-container mt-20">
+                <button class="rl-button special" onclick="toggleStats()">Classificações</button>
+                <button class="rl-button special" onclick="toggleTheme()">Mudar Tema</button>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
